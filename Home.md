@@ -1,1 +1,2 @@
-Welcome to the webstorge wiki!
+# **Webstorge wiki**
+## 목차
